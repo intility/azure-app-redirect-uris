@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.1](https://github.com/intility/azure-app-redirect-uris/compare/v1.3.0...v1.3.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* bump actions/setup-node from 7.1.0 to 7.2.0 ([#56](https://github.com/intility/azure-app-redirect-uris/issues/56)) ([43dfbfb](https://github.com/intility/azure-app-redirect-uris/commit/43dfbfb1119f896b820332f41c560f9b1d71a28a))
+* bump the frontend group with 4 updates ([#55](https://github.com/intility/azure-app-redirect-uris/issues/55)) ([17f48b9](https://github.com/intility/azure-app-redirect-uris/commit/17f48b9bd262f8e7c242930cd7ad98792cd20316))
+
 ## [1.3.0](https://github.com/intility/azure-app-redirect-uris/compare/v1.2.2...v1.3.0) (2026-10-30)
 
 
